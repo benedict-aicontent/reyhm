@@ -1,0 +1,10 @@
+# Only needed if you later connect the GitHub repo to Netlify
+# (auto-deploy on every push). Not used by Netlify Drop.
+[build]
+  publish = "app"
+
+# Always fetch the service worker fresh so updates reach the phones.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

@@ -1,0 +1,40 @@
+# --- Secrets and private data (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+# Signature images and test signature files
+signature*
+*signature*.png
+*signature*.jpg
+*signature*.jpeg
+# Generated quotations and test output
+*.pdf
+test-output/
+tests/output/
+tests/__pycache__/
+__pycache__/
+*.pyc
+
+# --- Netlify / Supabase local state ---
+.netlify/
+supabase/.temp/
+supabase/.branches/
+
+# --- Node (in case packages are added later) ---
+node_modules/
+npm-debug.log*
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Archives and logs ---
+*.zip
+*.log
